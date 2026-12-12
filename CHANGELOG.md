@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Config: `config.docker-unpinned-image` now reads a registry host with a port as part of the
+  image name, so `FROM localhost:5000/app` and `FROM registry.example.com:5000/team/base:latest` are
+  reported. A tag or digest after the port, like `host:5000/app:1.4`, still counts as pinned (#416 by
+  @hemanthexe).
 - Config: `config.nginx-autoindex` now also reports `autoindex on;` that follows a `{` or a `;`
   on the same line, as in `location /files { autoindex on; }`. A commented-out
   `# location / { autoindex on; }`, `fancy_autoindex on;`, `autoindex off;` and a `{` or `;`
