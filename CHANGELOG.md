@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Config: `config.tf-open-ingress` now also reports a Google `google_compute_firewall` whose
+  `source_ranges` list holds `0.0.0.0/0` or `::/0`, like SSH open to the internet (#420).
 - Action: new `include-tests` input (default `false`) passes `--include-tests`, so a workflow can
   ask for findings in test, spec and fixture files (#422 by @flaviomartil).
 - Dependencies: an OSV advisory's `GIT` ranges are no longer read for the fixed version. A
